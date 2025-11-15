@@ -1,0 +1,5 @@
+{
+  "name": "JSON to TOON Converter",
+  "description": "A simple, minimalistic web application to convert JSON data into the token-efficient TOON format, designed for Large Language Models (LLMs). Paste your JSON to see the live conversion.",
+  "requestFramePermissions": []
+}
